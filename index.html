@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛИНИЯ — независимая дизайн-студия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="ЛИНИЯ — небольшая дизайн-студия. Айдентика, digital-дизайн, упаковка и арт-дирекшн.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header" data-js="menu">
+    <a class="logo" href="#top">ЛИНИЯ<span>.</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#news">Новости</a>
+      <a href="#tiles">Направления</a>
+      <a href="#questions">Вопросы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false" data-menu-toggle>≡</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Небольшая дизайн-студия</p>
+      <h1>Дизайн с<br><span>характером.</span></h1>
+      <p class="intro">Помогаем хорошим идеям выглядеть понятно и красиво. Создаём айдентику и цифровые решения.</p>
+      <a class="button" href="#works">Наши направления ↓</a>
+      <div class="hero-shape" aria-hidden="true"><div class="shape-circle"></div><div class="shape-line"></div></div>
+    </section>
+
+    <section class="section news" id="news" data-js="news">
+      <div class="section-title"><p class="eyebrow">Новости студии</p><h2>Что нового?</h2></div>
+      <div class="news-grid">
+        <article class="news-card news-featured">
+          <div class="news-visual visual-green"><span>01 / ИДЕИ</span><b>Свежий<br>взгляд</b></div>
+          <p class="news-date">12.09.2025 · Заметки</p><h3>Как рождается визуальная идея</h3>
+          <p>Начинаем с вопросов, собираем контекст и ищем образ, который точно передаёт суть проекта.</p>
+        </article>
+        <article class="news-card">
+          <div class="news-visual visual-sand"><span>02 / ПРОЦЕСС</span><b>Меньше<br>шума</b></div>
+          <p class="news-date">04.09.2025 · Процесс</p><h3>Дизайн-система без лишнего</h3>
+          <p>Рассказываем, почему ясные правила помогают бренду быть цельным.</p>
+        </article>
+        <article class="news-card">
+          <div class="news-visual visual-pink"><span>03 / В СТУДИИ</span><b>Новый<br>этап</b></div>
+          <p class="news-date">28.08.2025 · Студия</p><h3>Открыты к новым задачам</h3>
+          <p>Берём в работу проекты, которым нужны характер и внимательное решение.</p>
+        </article>
+      </div>
+      <p class="note">Учебные материалы и новости дизайн-концепции.</p>
+    </section>
+
+    <section class="section tiles" id="tiles" data-js="tiles">
+      <div class="section-title"><p class="eyebrow">Направления работы</p><h2>Направления работы</h2></div>
+      <div class="tile-grid">
+        <article class="tile"><span>01</span><h3>Айдентика</h3><p>Логотип, цвет, типографика и визуальный язык бренда.</p><a href="#contact">Обсудить ↗</a></article>
+        <article class="tile"><span>02</span><h3>Digital-дизайн</h3><p>Сайты и цифровые продукты с понятной структурой.</p><a href="#contact">Обсудить ↗</a></article>
+        <article class="tile"><span>03</span><h3>Упаковка</h3><p>Форма и графика, которые помогают продукту выделиться.</p><a href="#contact">Обсудить ↗</a></article>
+        <article class="tile tile-dark"><span>04</span><h3>Арт-дирекшн</h3><p>Собираем отдельные решения в цельную визуальную систему.</p><a href="#contact">Обсудить ↗</a></article>
+      </div>
+    </section>
+
+
+
+    <section class="section portfolio" id="works" data-js="portfolio">
+      <div class="section-title"><p class="eyebrow">Работы студии</p><h2>Работы студии</h2></div>
+      <div class="tabs" role="tablist" aria-label="Фильтр проектов">
+        <button class="tab-button is-active" type="button" role="tab" aria-selected="true" aria-controls="portfolio-all" id="tab-all" data-filter="all">Все</button>
+        <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="portfolio-all" id="tab-brand" data-filter="brand">Айдентика</button>
+        <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="portfolio-all" id="tab-digital" data-filter="digital">Digital</button>
+      </div>
+      <div class="work-grid" id="portfolio-all" role="tabpanel" aria-labelledby="tab-all" tabindex="0">
+        
+        <article class="work-card" data-category="brand"><div class="work-image image-two"><span class="cafe-sub">АЙДЕНТИКА / 2025</span><span class="cafe-word">точка.</span></div><h3>Кофейня «Точка»</h3><p>Название, логотип и визуальный стиль кофейни.</p></article>
+        
+        <article class="work-card" data-category="digital"><div class="work-image visual-green"><span class="poster-word">MOVE</span></div><h3>Move — digital-платформа</h3><p>Интерфейс и дизайн-система сервиса.</p></article>
+      </div>
+    </section>
+
+    <section class="section slider-section" data-js="slider">
+      <div class="section-title"><p class="eyebrow">Идеи в движении</p><h2>Идеи в движении</h2></div>
+      <div class="slider" aria-roledescription="карусель" aria-label="Принципы студии">
+        <div class="slider-viewport">
+          <div class="slider-track">
+            <article class="slide slide-one" aria-label="Слайд 1 из 3"><span>01 / 03</span><h3>Сначала смысл.</h3><p>Погружаемся в задачу, чтобы найти точное решение, а не просто красивую форму.</p></article>
+            <article class="slide slide-two" aria-label="Слайд 2 из 3" aria-hidden="true"><span>02 / 03</span><h3>Меньше лишнего.</h3><p>Оставляем главное — ясную идею, выразительную графику и удобный опыт.</p></article>
+            <article class="slide slide-three" aria-label="Слайд 3 из 3" aria-hidden="true"><span>03 / 03</span><h3>Цельная система.</h3><p>Создаём решения, которые одинаково уверенно работают на всех носителях.</p></article>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <div class="slider-dots" aria-label="Выбрать слайд">
+            <button class="slider-dot is-active" type="button" aria-label="Слайд 1" aria-current="true"></button>
+            <button class="slider-dot" type="button" aria-label="Слайд 2"></button>
+            <button class="slider-dot" type="button" aria-label="Слайд 3"></button>
+          </div>
+          <span class="slider-counter" data-slide-counter aria-live="polite">1 / 3</span>
+          <div class="slider-arrows"><button class="slider-arrow" type="button" data-direction="-1" aria-label="Предыдущий слайд">←</button><button class="slider-arrow" type="button" data-direction="1" aria-label="Следующий слайд">→</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section questions" id="questions" data-js="questions">
+      <div class="section-title"><p class="eyebrow">FAQ</p><h2>Частые вопросы</h2></div>
+      <div class="question-list">
+        <article class="question">
+          <h3><button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="answer-1" id="question-1">С какими проектами вы работаете?<span aria-hidden="true">＋</span></button></h3>
+          <div class="accordion-panel" id="answer-1" role="region" aria-labelledby="question-1" hidden><p>С брендингом, цифровыми решениями, упаковкой и визуальными системами для разных задач.</p></div>
+        </article>
+        <article class="question">
+          <h3><button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="answer-2" id="question-2">С чего начинается работа?<span aria-hidden="true">＋</span></button></h3>
+          <div class="accordion-panel" id="answer-2" role="region" aria-labelledby="question-2" hidden><p>С короткого знакомства и обсуждения цели, аудитории, сроков и ожидаемого результата.</p></div>
+        </article>
+        <article class="question">
+          <h3><button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="answer-3" id="question-3">Можно обратиться только за одной услугой?<span aria-hidden="true">＋</span></button></h3>
+          <div class="accordion-panel" id="answer-3" role="region" aria-labelledby="question-3" hidden><p>Да. Можно заказать отдельную услугу или комплексное решение.</p></div>
+        </article>
+        <article class="question">
+          <h3><button class="accordion-trigger" type="button" aria-expanded="false" aria-controls="answer-4" id="question-4">Как узнать стоимость проекта?<span aria-hidden="true">＋</span></button></h3>
+          <div class="accordion-panel" id="answer-4" role="region" aria-labelledby="question-4" hidden><p>Напишите нам с описанием задачи — подготовим предложение после уточнения деталей.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Есть проект?</p>
+      <h2>Давайте<br><span>обсудим.</span></h2>
+      <p>Напишите нам — будем рады новым идеям.</p>
+      <button class="button button-light" type="button" data-dialog-open>Обсудить проект ↗</button>
+      <p class="contact-email">Или напишите: <a href="mailto:hello@line.studio">hello@line.studio</a></p>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" data-project-dialog aria-labelledby="dialog-title">
+    <div class="dialog-heading">
+      <p class="eyebrow">Новая задача</p>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть окно">×</button>
+    </div>
+    <h2 id="dialog-title">Расскажите о проекте</h2>
+    <form class="contact-form" data-contact-form novalidate>
+      <label for="form-name">Ваше имя *</label>
+      <input id="form-name" name="name" type="text" autocomplete="name" required>
+      <label for="form-email">Email *</label>
+      <input id="form-email" name="email" type="email" autocomplete="email" required>
+      <label for="form-message">Коротко о задаче *</label>
+      <textarea id="form-message" name="message" rows="3" required></textarea>
+      <label class="consent-label"><input name="consent" type="checkbox" required> Согласен(на) на обработку данных *</label>
+      <p class="form-message" data-form-message role="status" aria-live="polite"></p>
+      <button class="button" type="submit">Проверить и отправить</button>
+      <p class="form-hint">* Обязательные поля. Учебная форма: данные никуда не отправляются.</p>
+    </form>
+  </dialog>
+
+  <footer class="footer">
+    <a class="logo" href="#top">ЛИНИЯ<span>.</span></a>
+    <p>Практическая работа № 3<br>Программная верстка в дизайне</p>
+    <p class="status">Проверка: <strong data-js-status>ожидание...</strong></p>
+  </footer>
+
+  <section class="cookie-notice" id="cookie-notice" role="dialog" aria-modal="false" aria-labelledby="cookie-title" aria-describedby="cookie-description" hidden>
+    <div class="cookie-copy">
+      <p class="cookie-eyebrow">Ваш выбор важен</p>
+      <h2 id="cookie-title">Мы используем cookie</h2>
+      <p id="cookie-description">Файлы cookie помогают сайту работать корректно и запоминать ваши настройки. Вы можете принять все cookie или оставить только необходимые.</p>
+      <a class="cookie-policy" href="#contact">Подробнее</a>
+    </div>
+    <div class="cookie-actions">
+      <button class="cookie-button cookie-button-primary" id="cookie-accept" type="button">Принять все</button>
+      <button class="cookie-button cookie-button-secondary" id="cookie-reject" type="button">Только необходимые</button>
+    </div>
+  </section>
+\n</body>
+</html>
